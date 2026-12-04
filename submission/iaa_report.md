@@ -102,3 +102,16 @@ CI bootstrap lấy mẫu lại theo track-frame trong clip này. Các frame li�
 
 ## Phân tích bất đồng
 
+Overlap clip_086 (Hà Nội, đêm), 2 annotator độc lập (huy, thanh), 50 frame. Đã mở hai bản v0 chồng lên cùng frame. Tìm được 3 bất đồng; số frame tính từ 0.
+
+| # | Clip / frame | huy gán | thanh gán | Khác biệt thấy được | Ảnh hưởng số đo | Triage |
+|---|---|---|---|---|---|---|
+| 1 | clip_086 f0–f49 (rõ nhất f25, f33) | Vạch làn L1 bên trái: `style=dashed`, `color=white` | Cùng vạch: `style=solid`, `color=yellow` | Ảnh cho thấy vạch tim đường bên trái là vạch vàng, liền. Hình học hai bản khớp (lệch TB 3,6 px), chỉ khác thuộc tính. | `lane.style` và `lane.color`: kappa 0,00, α −0,308, % thô 52,1% trên 96 cặp | A: huy gán sai thuộc tính |
+| 2 | clip_086 f0–f49 (rõ nhất f25, f49) | Không vẽ lề bên trái | `road_curb` mép vỉa hè trái, từ (0,545) đến khoảng (511,493), bật `occluded` cả 50 frame | Bó vỉa trái nằm sau hàng xe máy đỗ và người đi bộ, chỉ thấy từng đoạn. Guideline chưa nói phải gán lề khi bị xe đỗ che gần hết hay bỏ qua. | `road_curb`: 51 FP, precision 0,49, F1 0,66 | B: quy tắc mơ hồ (R-TRK-02 và định nghĩa `road_curb`) |
+| 3 | clip_086 f33; f0–f27 | Lề phải: vắng ở f33 rồi quay lại, không bật `occluded`. Không bật `occluded` cho vạch làn ở frame nào | Lề phải có mặt cả 50 frame, `occluded` 49 frame; vạch R1 `occluded` 28 frame, vạch L1 15 frame | Ở f33 xe máy che mép phải. Hai người dùng ngưỡng "che quá 50%" khác nhau nên cờ `occluded` lệch nhau trên phần lớn clip. | Không tính vào F1 hay kappa; `check_tracks` báo QCV-24 cho track lề của huy ở f33 | B: ngưỡng 50% trong R-TRK-02 khó ước lượng bằng mắt |
+
+Hướng xử lý:
+
+- Ca 1 là lỗi một người, không đổi guideline: huy sửa vạch L1 thành `solid`, `yellow` trước khi xuất v1.
+- Ca 2 và ca 3 do quy tắc mơ hồ: ghi vào `edge_cases.csv` và gửi CR làm rõ (gán lề bị xe đỗ che hay không; cách ước lượng "che quá 50%").
+- v1 hiện vẫn trùng v0 nên số đo v1 chưa đổi. Sau khi áp dụng sửa ca 1 và CR được duyệt, xuất lại v1 và chạy lại báo cáo này.
