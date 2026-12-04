@@ -1,0 +1,6 @@
+ec_id,clip,frame,description,choices,triage,rule_id,cr_id,status
+EC-01,clip_158,38,Biển cấm rẽ trái bị vùng làm mờ khuôn mặt phủ kín ở một frame,giữ track + occluded | kết thúc track,,R-TRK-02,,mở
+EC-02,clip_158,0,Cột đèn có hai bóng sáng cùng màu xếp dọc; chưa rõ là hai đèn hay đèn kèm bộ đếm,một hộp cho cả cụm | hai hộp riêng,,R-LIGHT-01,,mở
+EC-03,clip_349,46,Đèn chuyển xanh đúng lúc cả khung bị ám xanh do lóa; khó xác định frame đổi màu,đổi green tại f46 | ghi unknown 1–2 frame rồi green,,R-LIGHT-01,,mở
+EC-04,clip_357,0,Thanh chắn sơn đỏ trắng dọc mép cầu,gán road_curb | bỏ qua,,R-TRK-04,,mở
+EC-05,clip_086,0,Vạch làn mờ trên đường ướt ban đêm và bị đèn xe phản chiếu,gán lane khi thấy ≥ 40 px | bỏ qua đoạn mờ,,R-TRK-03,,mở
