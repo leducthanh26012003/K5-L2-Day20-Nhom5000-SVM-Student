@@ -1,0 +1,157 @@
+label_id,clip,frame,track_id,label,qc_code,severity,rule_id,ambiguous_pending,note
+L001,clip_086,0,0,lane,,,,no,": Đạt"
+L002,clip_086,25,0,lane,,,,no,": Đạt"
+L003,clip_086,0,1,lane,,,,no," : Đạt"
+L004,clip_086,21,1,lane,,,,no," : Đạt"
+L005,clip_086,0,2,road_curb,,,,no," : Đạt"
+L006,clip_086,25,2,road_curb,,,,no," : Đạt"
+L007,clip_086,0,3,road_curb,,,,no," : Đạt"
+L008,clip_086,25,3,road_curb,,,,no," : Đạt"
+L009,clip_086,35,4,lane,,,,no," : Đạt"
+L010,clip_086,42,4,lane,,,,no," : Đạt"
+L011,clip_086,39,0,lane,QCV-23,nhẹ,R-TRK-01,no,check_tracks: polyline nhảy 17.3 px từ f38 sang f39 (ngưỡng 10 px); Đã xác nhận trên cvat
+L012,clip_158,0,0,traffic_sign,,,,no," : Đạt"
+L013,clip_158,25,0,traffic_sign,,,,no," : Đạt"
+L014,clip_158,0,1,traffic_sign,,,,no," : Đạt"
+L015,clip_158,25,1,traffic_sign,,,,no," : Đạt"
+L016,clip_158,0,2,traffic_sign,,,,no," : Đạt"
+L017,clip_158,25,2,traffic_sign,,,,no," : Đạt"
+L018,clip_158,0,3,traffic_light,,,,no," : Đạt"
+L019,clip_158,25,3,traffic_light,,,,no," : Đạt"
+L020,clip_158,0,4,traffic_light,,,,no," : Đạt"
+L021,clip_158,25,4,traffic_light,,,,no," : Đạt"
+L022,clip_158,1,5,road_curb,,,,no," : Đạt"
+L023,clip_158,25,5,road_curb,,,,no," : Đạt"
+L024,clip_158,1,6,road_curb,,,,no," : Đạt"
+L025,clip_158,25,6,road_curb,,,,no," : Đạt"
+L026,clip_224,0,0,road_curb,,,,no," : Đạt"
+L027,clip_224,25,0,road_curb,,,,no," : Đạt"
+L028,clip_224,0,1,road_curb,,,,no," : Đạt"
+L029,clip_224,8,1,road_curb,,,,no," : Đạt"
+L030,clip_224,0,2,lane,,,,no," : Đạt"
+L031,clip_224,17,2,lane,,,,no," : Đạt"
+L032,clip_224,20,0,road_curb,QCV-23,nhẹ,R-TRK-01,no,check_tracks: polyline nhảy không đo được (hai frame gần như không chồng nhau) từ f19 sang f20 (ngưỡng 10 px); Đã xác nhận trên cvat
+L033,clip_224,1,2,lane,QCV-23,nhẹ,R-TRK-01,no,check_tracks: polyline nhảy 12.9 px từ f0 sang f1 (ngưỡng 10 px); Đã xác nhận trên cvat
+L034,clip_224,2,2,lane,QCV-23,nhẹ,R-TRK-01,no,check_tracks: polyline nhảy 13.3 px từ f1 sang f2 (ngưỡng 10 px); Đã xác nhận trên cvat
+L035,clip_224,3,2,lane,QCV-23,nhẹ,R-TRK-01,no,check_tracks: polyline nhảy 14.2 px từ f2 sang f3 (ngưỡng 10 px); Đã xác nhận trên cvat
+L036,clip_224,4,2,lane,QCV-23,nhẹ,R-TRK-01,no,check_tracks: polyline nhảy 15.9 px từ f3 sang f4 (ngưỡng 10 px); Đã xác nhận trên cvat
+L037,clip_224,5,2,lane,QCV-23,nhẹ,R-TRK-01,no,check_tracks: polyline nhảy 15.7 px từ f4 sang f5 (ngưỡng 10 px); Đã xác nhận trên cvat
+L038,clip_224,6,2,lane,QCV-23,nhẹ,R-TRK-01,no,check_tracks: polyline nhảy 17.8 px từ f5 sang f6 (ngưỡng 10 px); Đã xác nhận trên cvat
+L039,clip_224,7,2,lane,QCV-23,nhẹ,R-TRK-01,no,check_tracks: polyline nhảy 19.5 px từ f6 sang f7 (ngưỡng 10 px); Đã xác nhận trên cvat
+L040,clip_224,8,2,lane,QCV-23,nhẹ,R-TRK-01,no,check_tracks: polyline nhảy 11.1 px từ f7 sang f8 (ngưỡng 10 px); Đã xác nhận trên cvat
+L041,clip_224,9,2,lane,QCV-23,nhẹ,R-TRK-01,no,check_tracks: polyline nhảy 12.3 px từ f8 sang f9 (ngưỡng 10 px); Đã xác nhận trên cvat
+L042,clip_224,10,2,lane,QCV-23,nhẹ,R-TRK-01,no,check_tracks: polyline nhảy 13.6 px từ f9 sang f10 (ngưỡng 10 px); Đã xác nhận trên cvat
+L043,clip_224,11,2,lane,QCV-23,nhẹ,R-TRK-01,no,check_tracks: polyline nhảy 15.1 px từ f10 sang f11 (ngưỡng 10 px); Đã xác nhận trên cvat
+L044,clip_224,12,2,lane,QCV-23,nhẹ,R-TRK-01,no,check_tracks: polyline nhảy không đo được (hai frame gần như không chồng nhau) từ f11 sang f12 (ngưỡng 10 px); Đã xác nhận trên cvat
+L045,clip_224,34,2,lane,QCV-24,chính,R-TRK-02,no,"check_tracks: track vắng f33–f33 rồi quay lại, không đánh occluded: nếu bị che thì giữ track và bật occluded; Đã xác nhận trên cvat"
+L046,clip_349,0,0,traffic_light,,,,no," : Đạt"
+L047,clip_349,25,0,traffic_light,,,,no," : Đạt"
+L048,clip_349,0,1,traffic_light,,,,no," : Đạt"
+L049,clip_349,25,1,traffic_light,,,,no," : Đạt"
+L050,clip_349,0,2,traffic_light,,,,no," : Đạt"
+L051,clip_349,25,2,traffic_light,,,,no," : Đạt"
+L052,clip_349,0,3,traffic_light,,,,no," : Đạt"
+L053,clip_349,25,3,traffic_light,,,,no," : Đạt"
+L054,clip_349,0,4,traffic_light,,,,no," : Đạt"
+L055,clip_349,25,4,traffic_light,,,,no," : Đạt"
+L056,clip_349,0,5,traffic_sign,,,,no," : Đạt"
+L057,clip_349,25,5,traffic_sign,,,,no," : Đạt"
+L058,clip_349,0,6,traffic_sign,,,,no," : Đạt"
+L059,clip_349,25,6,traffic_sign,QCV-21,chính,R-TRK-01,no,"check_tracks: hộp nhảy 25 px (IoU < 0,1) từ f24 sang f25: nghi gộp hai vật thể một ID; Đã xác nhận trên cvat"
+L060,clip_349,0,7,traffic_sign,,,,no," : Đạt"
+L061,clip_349,25,7,traffic_sign,,,,no," : Đạt"
+L062,clip_349,0,8,traffic_sign,,,,no," : Đạt"
+L063,clip_349,25,8,traffic_sign,,,,no," : Đạt"
+L064,clip_349,0,9,traffic_sign,,,,no," : Đạt"
+L065,clip_349,25,9,traffic_sign,,,,no," : Đạt"
+L066,clip_349,0,10,traffic_sign,,,,no," : Đạt"
+L067,clip_349,25,10,traffic_sign,,,,no," : Đạt"
+L068,clip_349,0,11,traffic_sign,,,,no," : Đạt"
+L069,clip_349,25,11,traffic_sign,,,,no," : Đạt"
+L070,clip_349,0,12,crosswalk,,,,no," : Đạt"
+L071,clip_349,25,12,crosswalk,,,,no," : Đạt"
+L072,clip_349,0,13,traffic_light,,,,no," : Đạt"
+L073,clip_349,25,13,traffic_light,,,,no," : Đạt"
+L074,clip_349,24,6,traffic_sign,QCV-21,chính,R-TRK-01,no,"check_tracks: hộp nhảy 18 px (IoU < 0,1) từ f23 sang f24: nghi gộp hai vật thể một ID; Đã xác nhận trên cvat"
+L075,clip_349,1,4,traffic_light,QCV-22,chính,R-LIGHT-01,no,check_tracks: color có 1 lần nghi nhấp nháy tại f1 (ngưỡng < 3 frame); Đã xác nhận trên cvat
+L076,clip_349,43,12,crosswalk,QCV-23,nhẹ,R-TRK-01,no,check_tracks: polygon nhảy 18.1 px từ f42 sang f43 (ngưỡng 10 px); Đã xác nhận trên cvat
+L077,clip_349,49,12,crosswalk,QCV-23,nhẹ,R-TRK-01,no,check_tracks: polygon nhảy 15.5 px từ f48 sang f49 (ngưỡng 10 px); Đã xác nhận trên cvat
+L078,clip_354,0,0,traffic_light,,,,no," : Đạt"
+L079,clip_354,25,0,traffic_light,,,,no," : Đạt"
+L080,clip_354,0,1,traffic_light,,,,no," : Đạt"
+L081,clip_354,25,1,traffic_light,,,,no," : Đạt"
+L082,clip_354,0,2,traffic_light,,,,no," : Đạt"
+L083,clip_354,25,2,traffic_light,,,,no," : Đạt"
+L084,clip_354,0,3,traffic_light,,,,no," : Đạt"
+L085,clip_354,25,3,traffic_light,,,,no," : Đạt"
+L086,clip_354,0,4,traffic_sign,,,,no," : Đạt"
+L087,clip_354,25,4,traffic_sign,,,,no," : Đạt"
+L088,clip_354,0,5,traffic_sign,,,,no," : Đạt"
+L089,clip_354,25,5,traffic_sign,,,,no," : Đạt"
+L090,clip_354,0,6,crosswalk,,,,no," : Đạt"
+L091,clip_354,25,6,crosswalk,,,,no," : Đạt"
+L092,clip_354,0,7,road_curb,,,,no," : Đạt"
+L093,clip_354,25,7,road_curb,,,,no," : Đạt"
+L094,clip_354,3,6,crosswalk,QCV-23,nhẹ,R-TRK-01,no,check_tracks: polygon nhảy 20.3 px từ f2 sang f3 (ngưỡng 10 px); Đã xác nhận trên cvat
+L095,clip_354,7,6,crosswalk,QCV-23,nhẹ,R-TRK-01,no,check_tracks: polygon nhảy 19.0 px từ f6 sang f7 (ngưỡng 10 px); Đã xác nhận trên cvat
+L096,clip_354,37,6,crosswalk,QCV-23,nhẹ,R-TRK-01,no,check_tracks: polygon nhảy 19.0 px từ f36 sang f37 (ngưỡng 10 px); Đã xác nhận trên cvat
+L097,clip_354,43,6,crosswalk,QCV-23,nhẹ,R-TRK-01,no,check_tracks: polygon nhảy 18.9 px từ f42 sang f43 (ngưỡng 10 px); Đã xác nhận trên cvat
+L098,clip_357,0,0,lane,,,,no," : Đạt"
+L099,clip_357,25,0,lane,,,,no," : Đạt"
+L100,clip_357,0,1,lane,,,,no," : Đạt"
+L101,clip_357,25,1,lane,,,,no," : Đạt"
+L102,clip_357,0,2,traffic_sign,,,,no," : Đạt"
+L103,clip_357,3,2,traffic_sign,,,,no," : Đạt"
+L104,clip_357,0,3,traffic_sign,,,,no," : Đạt"
+L105,clip_357,4,3,traffic_sign,,,,no," : Đạt"
+L106,clip_357,0,4,traffic_sign,,,,no," : Đạt"
+L107,clip_357,3,4,traffic_sign,,,,no," : Đạt"
+L108,clip_357,23,5,traffic_sign,,,,no," : Đạt"
+L109,clip_357,25,5,traffic_sign,,,,no," : Đạt"
+L110,clip_357,23,6,traffic_sign,,,,no," : Đạt"
+L111,clip_357,25,6,traffic_sign,QCV-21,chính,R-TRK-01,no,"check_tracks: hộp nhảy 47 px (IoU < 0,1) từ f24 sang f25: nghi gộp hai vật thể một ID; Đã xác nhận trên cvat"
+L112,clip_357,0,7,lane,,,,no," : Đạt"
+L113,clip_357,25,7,lane,,,,no," : Đạt"
+L114,clip_357,7,8,traffic_sign,,,,no," : Đạt"
+L115,clip_357,11,8,traffic_sign,,,,no," : Đạt"
+L116,clip_357,26,5,traffic_sign,QCV-21,chính,R-TRK-01,no,"check_tracks: hộp nhảy 71 px (IoU < 0,1) từ f25 sang f26: nghi gộp hai vật thể một ID; Đã xác nhận trên cvat"
+L117,clip_357,27,5,traffic_sign,QCV-21,chính,R-TRK-01,no,"check_tracks: hộp nhảy 115 px (IoU < 0,1) từ f26 sang f27: nghi gộp hai vật thể một ID; Đã xác nhận trên cvat"
+L118,clip_357,26,6,traffic_sign,QCV-21,chính,R-TRK-01,no,"check_tracks: hộp nhảy 73 px (IoU < 0,1) từ f25 sang f26: nghi gộp hai vật thể một ID; Đã xác nhận trên cvat"
+L119,clip_357,27,6,traffic_sign,QCV-21,chính,R-TRK-01,no,"check_tracks: hộp nhảy 128 px (IoU < 0,1) từ f26 sang f27: nghi gộp hai vật thể một ID; Đã xác nhận trên cvat"
+L120,clip_357,14,8,traffic_sign,QCV-21,chính,R-TRK-01,no,"check_tracks: hộp nhảy 62 px (IoU < 0,1) từ f13 sang f14: nghi gộp hai vật thể một ID; Đã xác nhận trên cvat"
+L121,clip_357,15,8,traffic_sign,QCV-21,chính,R-TRK-01,no,"check_tracks: hộp nhảy 111 px (IoU < 0,1) từ f14 sang f15: nghi gộp hai vật thể một ID; Đã xác nhận trên cvat"
+L122,clip_357,1,0,lane,QCV-23,nhẹ,R-TRK-01,no,check_tracks: polyline nhảy 14.0 px từ f0 sang f1 (ngưỡng 10 px); Đã xác nhận trên cvat
+L123,clip_357,2,0,lane,QCV-23,nhẹ,R-TRK-01,no,check_tracks: polyline nhảy 10.4 px từ f1 sang f2 (ngưỡng 10 px); Đã xác nhận trên cvat
+L124,clip_357,5,1,lane,QCV-23,nhẹ,R-TRK-01,no,check_tracks: polyline nhảy 10.9 px từ f4 sang f5 (ngưỡng 10 px); Đã xác nhận trên cvat
+L125,clip_357,30,1,lane,QCV-23,nhẹ,R-TRK-01,no,check_tracks: polyline nhảy 10.3 px từ f29 sang f30 (ngưỡng 10 px); Đã xác nhận trên cvat
+L126,clip_357,32,1,lane,QCV-23,nhẹ,R-TRK-01,no,check_tracks: polyline nhảy 10.8 px từ f31 sang f32 (ngưỡng 10 px); Đã xác nhận trên cvat
+L127,clip_357,40,1,lane,QCV-23,nhẹ,R-TRK-01,no,check_tracks: polyline nhảy 10.2 px từ f39 sang f40 (ngưỡng 10 px); Đã xác nhận trên cvat
+L128,clip_357,41,1,lane,QCV-23,nhẹ,R-TRK-01,no,check_tracks: polyline nhảy 10.4 px từ f40 sang f41 (ngưỡng 10 px); Đã xác nhận trên cvat
+L129,clip_357,42,1,lane,QCV-23,nhẹ,R-TRK-01,no,check_tracks: polyline nhảy 15.0 px từ f41 sang f42 (ngưỡng 10 px); Đã xác nhận trên cvat
+L130,clip_357,43,1,lane,QCV-23,nhẹ,R-TRK-01,no,check_tracks: polyline nhảy 14.2 px từ f42 sang f43 (ngưỡng 10 px); Đã xác nhận trên cvat
+L131,clip_357,44,1,lane,QCV-23,nhẹ,R-TRK-01,no,check_tracks: polyline nhảy 14.4 px từ f43 sang f44 (ngưỡng 10 px); Đã xác nhận trên cvat
+L132,clip_357,45,1,lane,QCV-23,nhẹ,R-TRK-01,no,check_tracks: polyline nhảy 17.2 px từ f44 sang f45 (ngưỡng 10 px); Đã xác nhận trên cvat
+L133,clip_357,46,1,lane,QCV-23,nhẹ,R-TRK-01,no,check_tracks: polyline nhảy 13.2 px từ f45 sang f46 (ngưỡng 10 px); Đã xác nhận trên cvat
+L134,clip_357,47,1,lane,QCV-23,nhẹ,R-TRK-01,no,check_tracks: polyline nhảy 12.2 px từ f46 sang f47 (ngưỡng 10 px); Đã xác nhận trên cvat
+L135,clip_357,48,1,lane,QCV-23,nhẹ,R-TRK-01,no,check_tracks: polyline nhảy 10.5 px từ f47 sang f48 (ngưỡng 10 px); Đã xác nhận trên cvat
+L136,clip_357,49,7,lane,QCV-23,nhẹ,R-TRK-01,no,check_tracks: polyline nhảy 10.1 px từ f48 sang f49 (ngưỡng 10 px); Đã xác nhận trên cvat
+L137,clip_421,0,0,traffic_sign,,,,no," : Đạt"
+L138,clip_421,25,0,traffic_sign,,,,no," : Đạt"
+L139,clip_421,0,1,traffic_sign,,,,no," : Đạt"
+L140,clip_421,25,1,traffic_sign,,,,no," : Đạt"
+L141,clip_421,0,2,traffic_sign,,,,no," : Đạt"
+L142,clip_421,25,2,traffic_sign,,,,no," : Đạt"
+L143,clip_421,0,3,traffic_sign,,,,no," : Đạt"
+L144,clip_421,25,3,traffic_sign,,,,no," : Đạt"
+L145,clip_421,0,4,traffic_sign,,,,no," : Đạt"
+L146,clip_421,25,4,traffic_sign,,,,no," : Đạt"
+L147,clip_421,0,5,traffic_sign,,,,no," : Đạt"
+L148,clip_421,25,5,traffic_sign,,,,no," : Đạt"
+L149,clip_421,0,6,traffic_sign,,,,no," : Đạt"
+L150,clip_421,25,6,traffic_sign,,,,no," : Đạt"
+L151,clip_421,0,7,traffic_sign,,,,no," : Đạt"
+L152,clip_421,25,7,traffic_sign,,,,no," : Đạt"
+L153,clip_421,0,8,road_curb,,,,no," : Đạt"
+L154,clip_421,25,8,road_curb,,,,no," : Đạt"
+L155,clip_421,0,9,lane,,,,no," : Đạt"
+L156,clip_421,25,9,lane,,,,no," : Đạt"
