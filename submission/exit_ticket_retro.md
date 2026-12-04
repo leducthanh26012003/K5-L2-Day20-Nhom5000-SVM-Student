@@ -8,29 +8,25 @@
 2. **Quy tắc khó nhất:** R-TRK-02 (CR-5000-02), lề trái bị xe máy đỗ che ở clip_086 f25 và f49 (EC-06). Một người bỏ, một người gán + `occluded` cả 50 frame, làm `road_curb` có 51 FP, F1 0,66.
 3. **Quyết định:** ↻ Rework. Mẫu kiểm 156 nhãn trên 7 clip; lỗi nặng 0, lỗi chính 11/156 = 7,1% (> 5%), lỗi nhẹ 35. 9/11 lỗi chính là QCV-21 (nghi gộp hai biển vào một ID) ở clip_357 và clip_349.
 
-### (tài khoản GitHub của thành viên 2)
+### (tài khoản GitHub của thành viên 2): Phạm Trần Anh
 
-1. …
-2. …
-3. …
+1. GemmaP512
 
-### (tài khoản GitHub của thành viên 3)
 
-1. …
-2. …
-3. …
+### (tài khoản GitHub của thành viên 3): Nguyễn Viết Minh
 
-### (tài khoản GitHub của thành viên 4)
+1. minh23012003
 
-1. …
-2. …
-3. …
 
-### (tài khoản GitHub của thành viên 5)
+### (tài khoản GitHub của thành viên 4): Phạm Quang Huy
 
-1. …
-2. …
-3. …
+1. feedfoot
+
+
+### (tài khoản GitHub của thành viên 5): Cao Văn Dương
+
+1. Duong122702
+
 
 ## Retro nhóm (3 điểm)
 
