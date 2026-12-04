@@ -4,5 +4,5 @@ EC-02,clip_158,0,Cột đèn có hai bóng sáng cùng màu xếp dọc; chưa r
 EC-03,clip_349,46,Đèn chuyển xanh đúng lúc cả khung bị ám xanh do lóa; khó xác định frame đổi màu,đổi green tại f46 | ghi unknown 1–2 frame rồi green,,R-LIGHT-01,,mở
 EC-04,clip_357,0,Thanh chắn sơn đỏ trắng dọc mép cầu,gán road_curb | bỏ qua,,R-TRK-04,,mở
 EC-05,clip_086,0,Vạch làn mờ trên đường ướt ban đêm và bị đèn xe phản chiếu,gán lane khi thấy ≥ 40 px | bỏ qua đoạn mờ,,R-TRK-03,,mở
-EC-06,clip_086,25,"Bó vỉa trái nằm sau hàng xe máy đỗ, chỉ thấy từng đoạn; huy không vẽ, thanh vẽ road_curb và bật occluded cả 50 frame",gán road_curb + occluded | bỏ qua khi bị xe đỗ che gần hết,B,R-TRK-02,,mở
+EC-06,clip_086,25,"Bó vỉa trái nằm sau hàng xe máy đỗ, chỉ thấy từng đoạn; huy không vẽ, thanh vẽ road_curb và bật occluded cả 50 frame",gán road_curb + occluded | bỏ qua khi bị xe đỗ che gần hết,B,R-TRK-02,CR-5000-02,đã giải quyết
 EC-07,clip_086,33,"Xe máy che mép phải; huy để track lề vắng ở f33 không bật occluded, thanh bật occluded 49/50 frame cho lề và 15–28 frame cho vạch làn",bật occluded khi che > 50% | chỉ bật khi không còn thấy phần nào,B,R-TRK-02,,mở
