@@ -8,7 +8,7 @@
       <mode>annotation</mode>
       <overlap>0</overlap>
       <created>2026-12-04 10:18:21.289731+00:00</created>
-      <updated>2026-12-04 16:09:41.653312+00:00</updated>
+      <updated>2026-12-04 16:53:19.699457+00:00</updated>
       <subset>default</subset>
       <start_frame>0</start_frame>
       <stop_frame>49</stop_frame>
@@ -126,7 +126,7 @@ other</values>
         </label>
       </labels>
     </job>
-    <dumped>2026-12-04 16:10:02.398564+00:00</dumped>
+    <dumped>2026-12-04 16:53:39.254968+00:00</dumped>
   </meta>
   <track id="0" label="traffic_light" source="semi-auto">
     <box frame="0" keyframe="1" outside="0" occluded="0" xtl="650.67" ytl="345.86" xbr="658.38" ybr="364.49" z_order="0">
@@ -313,8 +313,8 @@ other</values>
       <attribute name="color">red</attribute>
       <attribute name="type">vehicle</attribute>
     </box>
-    <box frame="46" keyframe="0" outside="0" occluded="0" xtl="650.03" ytl="343.74" xbr="660.03" ybr="361.12" z_order="0">
-      <attribute name="color">red</attribute>
+    <box frame="46" keyframe="1" outside="0" occluded="0" xtl="650.03" ytl="343.74" xbr="660.03" ybr="361.12" z_order="0">
+      <attribute name="color">green</attribute>
       <attribute name="type">vehicle</attribute>
     </box>
     <box frame="47" keyframe="1" outside="0" occluded="0" xtl="650.03" ytl="343.54" xbr="660.03" ybr="360.92" z_order="0">
@@ -515,8 +515,8 @@ other</values>
       <attribute name="color">red</attribute>
       <attribute name="type">vehicle</attribute>
     </box>
-    <box frame="46" keyframe="0" outside="0" occluded="0" xtl="664.12" ytl="348.25" xbr="674.12" ybr="358.25" z_order="0">
-      <attribute name="color">red</attribute>
+    <box frame="46" keyframe="1" outside="0" occluded="0" xtl="664.12" ytl="348.25" xbr="674.12" ybr="358.25" z_order="0">
+      <attribute name="color">green</attribute>
       <attribute name="type">vehicle</attribute>
     </box>
     <box frame="47" keyframe="1" outside="0" occluded="0" xtl="664.22" ytl="347.93" xbr="674.22" ybr="357.93" z_order="0">
@@ -717,8 +717,8 @@ other</values>
       <attribute name="color">red</attribute>
       <attribute name="type">vehicle</attribute>
     </box>
-    <box frame="46" keyframe="0" outside="0" occluded="0" xtl="689.28" ytl="344.08" xbr="699.28" ybr="362.06" z_order="0">
-      <attribute name="color">red</attribute>
+    <box frame="46" keyframe="1" outside="0" occluded="0" xtl="689.28" ytl="344.08" xbr="699.28" ybr="362.06" z_order="0">
+      <attribute name="color">green</attribute>
       <attribute name="type">vehicle</attribute>
     </box>
     <box frame="47" keyframe="1" outside="0" occluded="0" xtl="689.37" ytl="343.89" xbr="699.37" ybr="361.87" z_order="0">
@@ -730,7 +730,7 @@ other</values>
       <attribute name="type">vehicle</attribute>
     </box>
     <box frame="49" keyframe="1" outside="0" occluded="0" xtl="689.56" ytl="343.51" xbr="699.56" ybr="361.49" z_order="0">
-      <attribute name="color">red</attribute>
+      <attribute name="color">green</attribute>
       <attribute name="type">vehicle</attribute>
     </box>
   </track>
@@ -919,8 +919,8 @@ other</values>
       <attribute name="color">red</attribute>
       <attribute name="type">vehicle</attribute>
     </box>
-    <box frame="46" keyframe="0" outside="0" occluded="0" xtl="703.47" ytl="346.73" xbr="713.47" ybr="356.73" z_order="0">
-      <attribute name="color">red</attribute>
+    <box frame="46" keyframe="1" outside="0" occluded="0" xtl="703.47" ytl="346.73" xbr="713.47" ybr="356.73" z_order="0">
+      <attribute name="color">green</attribute>
       <attribute name="type">vehicle</attribute>
     </box>
     <box frame="47" keyframe="1" outside="0" occluded="0" xtl="703.56" ytl="346.40" xbr="713.56" ybr="356.40" z_order="0">
@@ -1053,80 +1053,80 @@ other</values>
       <attribute name="color">unknown</attribute>
       <attribute name="type">pedestrian</attribute>
     </box>
-    <box frame="29" keyframe="0" outside="0" occluded="0" xtl="1029.64" ytl="400.69" xbr="1039.64" ybr="410.69" z_order="0">
+    <box frame="29" keyframe="0" outside="0" occluded="0" xtl="1029.39" ytl="400.86" xbr="1039.39" ybr="410.86" z_order="0">
       <attribute name="color">unknown</attribute>
       <attribute name="type">pedestrian</attribute>
     </box>
-    <box frame="30" keyframe="0" outside="0" occluded="0" xtl="1029.97" ytl="400.54" xbr="1039.97" ybr="410.54" z_order="0">
+    <box frame="30" keyframe="0" outside="0" occluded="0" xtl="1029.47" ytl="400.88" xbr="1039.47" ybr="410.88" z_order="0">
       <attribute name="color">unknown</attribute>
       <attribute name="type">pedestrian</attribute>
     </box>
-    <box frame="31" keyframe="0" outside="0" occluded="0" xtl="1030.30" ytl="400.39" xbr="1040.30" ybr="410.39" z_order="0">
+    <box frame="31" keyframe="0" outside="0" occluded="0" xtl="1029.55" ytl="400.89" xbr="1039.55" ybr="410.89" z_order="0">
       <attribute name="color">unknown</attribute>
       <attribute name="type">pedestrian</attribute>
     </box>
-    <box frame="32" keyframe="0" outside="0" occluded="0" xtl="1030.62" ytl="400.24" xbr="1040.62" ybr="410.24" z_order="0">
+    <box frame="32" keyframe="0" outside="0" occluded="0" xtl="1029.62" ytl="400.91" xbr="1039.62" ybr="410.91" z_order="0">
       <attribute name="color">unknown</attribute>
       <attribute name="type">pedestrian</attribute>
     </box>
-    <box frame="33" keyframe="0" outside="0" occluded="0" xtl="1030.95" ytl="400.08" xbr="1040.95" ybr="410.08" z_order="0">
+    <box frame="33" keyframe="0" outside="0" occluded="0" xtl="1029.70" ytl="400.92" xbr="1039.70" ybr="410.92" z_order="0">
       <attribute name="color">unknown</attribute>
       <attribute name="type">pedestrian</attribute>
     </box>
-    <box frame="34" keyframe="0" outside="0" occluded="0" xtl="1031.28" ytl="399.93" xbr="1041.28" ybr="409.93" z_order="0">
+    <box frame="34" keyframe="0" outside="0" occluded="0" xtl="1029.78" ytl="400.94" xbr="1039.78" ybr="410.94" z_order="0">
       <attribute name="color">unknown</attribute>
       <attribute name="type">pedestrian</attribute>
     </box>
-    <box frame="35" keyframe="0" outside="0" occluded="0" xtl="1031.61" ytl="399.78" xbr="1041.61" ybr="409.78" z_order="0">
+    <box frame="35" keyframe="0" outside="0" occluded="0" xtl="1029.86" ytl="400.95" xbr="1039.86" ybr="410.95" z_order="0">
       <attribute name="color">unknown</attribute>
       <attribute name="type">pedestrian</attribute>
     </box>
-    <box frame="36" keyframe="0" outside="0" occluded="0" xtl="1031.94" ytl="399.62" xbr="1041.94" ybr="409.62" z_order="0">
+    <box frame="36" keyframe="0" outside="0" occluded="0" xtl="1029.94" ytl="400.97" xbr="1039.94" ybr="410.97" z_order="0">
       <attribute name="color">unknown</attribute>
       <attribute name="type">pedestrian</attribute>
     </box>
-    <box frame="37" keyframe="0" outside="0" occluded="0" xtl="1032.27" ytl="399.47" xbr="1042.27" ybr="409.47" z_order="0">
+    <box frame="37" keyframe="0" outside="0" occluded="0" xtl="1030.02" ytl="400.98" xbr="1040.02" ybr="410.98" z_order="0">
       <attribute name="color">unknown</attribute>
       <attribute name="type">pedestrian</attribute>
     </box>
-    <box frame="38" keyframe="0" outside="0" occluded="0" xtl="1032.60" ytl="399.32" xbr="1042.60" ybr="409.32" z_order="0">
+    <box frame="38" keyframe="0" outside="0" occluded="0" xtl="1030.10" ytl="401.00" xbr="1040.10" ybr="411.00" z_order="0">
       <attribute name="color">unknown</attribute>
       <attribute name="type">pedestrian</attribute>
     </box>
-    <box frame="39" keyframe="0" outside="0" occluded="0" xtl="1032.93" ytl="399.17" xbr="1042.93" ybr="409.17" z_order="0">
+    <box frame="39" keyframe="0" outside="0" occluded="0" xtl="1030.18" ytl="401.01" xbr="1040.18" ybr="411.01" z_order="0">
       <attribute name="color">unknown</attribute>
       <attribute name="type">pedestrian</attribute>
     </box>
-    <box frame="40" keyframe="0" outside="0" occluded="0" xtl="1033.26" ytl="399.01" xbr="1043.26" ybr="409.01" z_order="0">
-      <attribute name="color">unknown</attribute>
+    <box frame="40" keyframe="1" outside="0" occluded="0" xtl="1030.26" ytl="401.03" xbr="1040.26" ybr="411.03" z_order="0">
+      <attribute name="color">red</attribute>
       <attribute name="type">pedestrian</attribute>
     </box>
-    <box frame="41" keyframe="0" outside="0" occluded="0" xtl="1033.58" ytl="398.86" xbr="1043.58" ybr="408.86" z_order="0">
-      <attribute name="color">unknown</attribute>
+    <box frame="41" keyframe="1" outside="0" occluded="0" xtl="1030.33" ytl="401.04" xbr="1040.33" ybr="411.04" z_order="0">
+      <attribute name="color">red</attribute>
       <attribute name="type">pedestrian</attribute>
     </box>
-    <box frame="42" keyframe="0" outside="0" occluded="0" xtl="1033.91" ytl="398.71" xbr="1043.91" ybr="408.71" z_order="0">
-      <attribute name="color">unknown</attribute>
+    <box frame="42" keyframe="1" outside="0" occluded="0" xtl="1031.78" ytl="399.42" xbr="1041.78" ybr="409.42" z_order="0">
+      <attribute name="color">red</attribute>
       <attribute name="type">pedestrian</attribute>
     </box>
-    <box frame="43" keyframe="0" outside="0" occluded="0" xtl="1034.24" ytl="398.55" xbr="1044.24" ybr="408.55" z_order="0">
-      <attribute name="color">unknown</attribute>
+    <box frame="43" keyframe="1" outside="0" occluded="0" xtl="1031.96" ytl="399.32" xbr="1041.96" ybr="409.32" z_order="0">
+      <attribute name="color">red</attribute>
       <attribute name="type">pedestrian</attribute>
     </box>
-    <box frame="44" keyframe="0" outside="0" occluded="0" xtl="1034.57" ytl="398.40" xbr="1044.57" ybr="408.40" z_order="0">
-      <attribute name="color">unknown</attribute>
+    <box frame="44" keyframe="1" outside="0" occluded="0" xtl="1034.57" ytl="398.40" xbr="1044.57" ybr="408.40" z_order="0">
+      <attribute name="color">red</attribute>
       <attribute name="type">pedestrian</attribute>
     </box>
     <box frame="45" keyframe="1" outside="0" occluded="0" xtl="1034.90" ytl="398.25" xbr="1044.90" ybr="408.25" z_order="0">
-      <attribute name="color">unknown</attribute>
+      <attribute name="color">red</attribute>
       <attribute name="type">pedestrian</attribute>
     </box>
-    <box frame="46" keyframe="0" outside="0" occluded="0" xtl="1036.91" ytl="397.53" xbr="1046.91" ybr="407.53" z_order="0">
-      <attribute name="color">unknown</attribute>
+    <box frame="46" keyframe="1" outside="0" occluded="0" xtl="1036.91" ytl="397.53" xbr="1046.91" ybr="407.53" z_order="0">
+      <attribute name="color">red</attribute>
       <attribute name="type">pedestrian</attribute>
     </box>
-    <box frame="47" keyframe="0" outside="0" occluded="0" xtl="1038.93" ytl="396.82" xbr="1048.93" ybr="406.82" z_order="0">
-      <attribute name="color">unknown</attribute>
+    <box frame="47" keyframe="1" outside="0" occluded="0" xtl="1038.93" ytl="396.82" xbr="1048.93" ybr="406.82" z_order="0">
+      <attribute name="color">red</attribute>
       <attribute name="type">pedestrian</attribute>
     </box>
     <box frame="48" keyframe="1" outside="0" occluded="0" xtl="1040.94" ytl="396.10" xbr="1050.94" ybr="406.10" z_order="0">
@@ -1134,7 +1134,7 @@ other</values>
       <attribute name="type">pedestrian</attribute>
     </box>
     <box frame="49" keyframe="1" outside="0" occluded="0" xtl="1042.96" ytl="395.39" xbr="1052.96" ybr="405.39" z_order="0">
-      <attribute name="color">unknown</attribute>
+      <attribute name="color">red</attribute>
       <attribute name="type">pedestrian</attribute>
     </box>
   </track>
