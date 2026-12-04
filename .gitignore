@@ -20,3 +20,6 @@ venv/
 .DS_Store
 Thumbs.db
 .env
+
+# Tệp làm việc cục bộ (nhãn nháp AI, bản sao export)
+work/
